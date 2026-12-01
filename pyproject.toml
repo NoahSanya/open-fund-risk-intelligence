@@ -1,1 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
 
+[project]
+name = "open-fund-risk-intelligence"
+version = "1.0.0"
+description = "Public SEC N-PORT holdings research and reproducible fund risk screens"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+nport-risk = "src.cli:main"
+nport-sample = "src.ingestion.load_sample:main"
+nport-validate = "src.validation.validate_sample:main"
+
+[tool.setuptools.packages.find]
+include = ["src", "src.ingestion", "src.risk_engine", "src.validation"]
