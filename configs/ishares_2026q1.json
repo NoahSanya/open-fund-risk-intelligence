@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-03-31",
+  "share_classes": {
+    "S000004310": "C000012040",
+    "S000004362": "C000012092"
+  },
+  "minimum_months": 12,
+  "scenario_price_shock_percent": {
+    "EC": -20,
+    "EP": -20,
+    "DBT": -5,
+    "LON": -5,
+    "ABS-MBS": -8,
+    "ABS-ABCP": -4,
+    "ABS-CBDO": -12,
+    "ABS-O": -10,
+    "STIV": 0
+  },
+  "alert_thresholds": {
+    "top_5_share_of_named_marks_percent": 25,
+    "restricted_mark_percent_of_nav": 5
+  },
+  "documents": {
+    "S000004310": {
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312525162603/R687.htm",
+      "title": "iShares Core S&P 500 ETF principal investment strategies",
+      "effective_date": "2025-08-01",
+      "excerpts": [
+        "The Fund generally will invest at least 80% of its assets in the component securities of its Underlying Index"
+      ]
+    },
+    "S000004362": {
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312525151199/d927201d497k.htm",
+      "title": "iShares Core U.S. Aggregate Bond ETF summary prospectus",
+      "effective_date": "2025-06-27",
+      "excerpts": [
+        "seeks to track the investment results of an index composed of the total U.S. investment-grade bond market."
+      ]
+    }
+  }
+}
